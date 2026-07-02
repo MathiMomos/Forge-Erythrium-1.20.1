@@ -1,9 +1,0 @@
-{
-  "parent": "erythrium:block/partially_fullbright",
-  "render_type": "cutout",
-  "textures": {
-    "particle": "erythrium:block/ignite_ore_base",
-    "base": "erythrium:block/ignite_ore_base",
-    "fullbright": "erythrium:block/ignite_ore_emissive"
-  }
-}

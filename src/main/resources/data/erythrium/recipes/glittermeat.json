@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " # ",
+    "#$#",
+    " # "
+  ],
+  "key": {
+    "#": {
+      "item": "erythrium:erythrium"
+    },
+    "$": {
+      "item": "minecraft:porkchop"
+    }
+  },
+  "result": {
+    "item": "erythrium:glittermeat",
+    "count": 2
+  }
+}

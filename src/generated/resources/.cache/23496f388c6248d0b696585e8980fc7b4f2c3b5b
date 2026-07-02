@@ -1,5 +1,5 @@
-// 1.20.1	2024-12-21T03:02:29.3279578	Tags for minecraft:item mod id erythrium
+// 1.20.1	2025-11-15T02:42:41.5270106	Tags for minecraft:item mod id erythrium
 f47b33efae5fb0ff836340306fdbe0040f033f83 data/minecraft/tags/items/music_discs.json
-63c83080c1315c9a59e7c6228e02e59762794a17 data/minecraft/tags/items/trimmable_armor.json
-7b526b90c4f713ac5538cecf77f85f54a71d5c05 data/minecraft/tags/items/trim_materials.json
+24d09dcf5e965aabb51a620ccc8e88f139b28c1c data/minecraft/tags/items/trimmable_armor.json
+023f2567a518d6d99c4fc4288002827046725116 data/minecraft/tags/items/trim_materials.json
 3c7f97b8627fb609545e6c30345f0278b5fe8454 data/minecraft/tags/items/trim_templates.json

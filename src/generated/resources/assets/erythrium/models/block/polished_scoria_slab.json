@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "erythrium:block/polished_scoria",
-    "side": "erythrium:block/polished_scoria",
-    "top": "erythrium:block/polished_scoria"
-  }
-}

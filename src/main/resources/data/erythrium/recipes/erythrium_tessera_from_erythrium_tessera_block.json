@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "erythrium:erythrium_tessera_block"
+    }
+  ],
+  "result": {
+    "item": "erythrium:erythrium_tessera",
+    "count": 4
+  }
+}

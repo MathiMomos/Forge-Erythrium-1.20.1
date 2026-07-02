@@ -1,21 +1,7 @@
 {
   "item.erythrium.erythrium": "Erythrium",
   "item.erythrium.rough_erythrium": "Rough Erythrium",
-  "item.erythrium.erythrium_twin": "Erythrium Twin",
-
-  "item.erythrium.leather_fragment": "Leather Fragment",
-  "item.erythrium.copper_plate": "Copper Plate",
-  "item.erythrium.iron_plate": "Iron Plate",
-  "item.erythrium.gold_plate": "Gold Plate",
-  "item.erythrium.rough_diamond": "Rough Diamond",
-  "item.erythrium.diamond_twin": "Diamond Twin",
-  "item.erythrium.rough_emerald": "Rough Emerald",
-  "item.erythrium.lazurite": "Lazurite",
-  "item.erythrium.enchanted_tome": "Enchanted Tome",
-
-  "item.erythrium.stardust": "Stardust",
-  "item.erythrium.nether_star_shard": "Nether Star Shard",
-  "item.erythrium.starshine": "Starshine",
+  "item.erythrium.erythrium_tessera": "Erythrium Tessera",
 
   "item.erythrium.erythrium_sword": "Erythrium Sword",
   "item.erythrium.erythrium_pickaxe": "Erythrium Pickaxe",
@@ -33,32 +19,8 @@
   "block.erythrium.reddish_deepslate_tiles_block": "Reddish Deepslate Tiles Block",
   "block.erythrium.erythrium_ore": "Erythrium Ore",
   "block.erythrium.deepslate_erythrium_ore": "Deepslate Erythrium Ore",
-  "block.erythrium.compacted_erythrium": "Compacted Erythrium",
+  "block.erythrium.erythrium_tessera_block": "Erythrium Tessera Block",
   "block.erythrium.chiseled_erythrium_block": "Chiseled Erythrium Block",
-
-  "block.erythrium.ignite_ore": "Ignite Ore",
-  "block.erythrium.ignite_block": "Ignite Block",
-  "item.erythrium.ignite": "Ignite",
-
-  "block.erythrium.nether_rose_quartz_ore": "Nether Rose Quartz Ore",
-  "block.erythrium.rose_quartz_block": "Rose Quartz Block",
-  "block.erythrium.rose_quartz_stairs": "Rose Quartz Stairs",
-  "block.erythrium.rose_quartz_slab": "Rose Quartz Slab",
-  "block.erythrium.chiseled_rose_quartz_block": "Chiseled Rose Quartz Block",
-  "block.erythrium.rose_quartz_bricks": "Rose Quartz Bricks",
-  "block.erythrium.rose_quartz_pillar": "Rose Quartz Pillar",
-  "block.erythrium.smooth_rose_quartz": "Smooth Rose Quartz",
-  "block.erythrium.smooth_rose_quartz_stairs": "Smooth Rose Quartz Stairs",
-  "block.erythrium.smooth_rose_quartz_slab": "Smooth Rose Quartz Slab",
-  "item.erythrium.rough_nether_rose_quartz": "Rough Nether Rose Quartz",
-  "item.erythrium.rough_nether_quartz": "Rough Nether Quartz",
-  "item.erythrium.nether_rose_quartz": "Nether Rose Quartz",
-
-  "block.erythrium.flint_block": "Flint Block",
-
-  "item.erythrium.copper_nugget": "Copper Nugget",
-  "item.erythrium.copper_circuit": "Copper Circuit",
-  "block.erythrium.copper_charger": "Copper Charger",
 
   "item.erythrium.erythrium_crown": "Erythrium Crown",
   "item.erythrium.erythrium_chestplate": "Erythrium Chestplate",
@@ -67,136 +29,11 @@
 
   "block.erythrium.tomathi_block": "Tomathi Block",
 
-  "block.erythrium.diamond_cutter": "Diamond Cutter",
-  "block.erythrium.metalurgic_station": "Metalurgic Station",
-
   "item.erythrium_upgrade_smithing_template.upgrade_description": "§7Erythrium Upgrade",
-  "item.erythrium_upgrade_smithing_template.ingredients": "§9Erythrium Twin",
+  "item.erythrium_upgrade_smithing_template.ingredients": "§9Erythrium Tessera",
   "item.erythrium_upgrade_smithing_template.aplies_to": "§9Diamond Equipment",
   "item.erythrium_upgrade_smithing_template.base_slot_description": "Add diamond armor",
-  "item.erythrium_upgrade_smithing_template.additions_slot_description": "Add Erythrium Twin",
-
-  "item.erythrium.raw_iron_nugget": "Raw Iron Nugget",
-  "block.erythrium.iron_nugget_ore": "Iron Nugget Ore",
-
-  "item.erythrium.copper_helmet": "Copper Helmet",
-  "item.erythrium.copper_chestplate": "Copper Chestplate",
-  "item.erythrium.copper_leggings": "Copper Leggings",
-  "item.erythrium.copper_boots": "Copper Boots",
-
-  "item.erythrium.exposed_copper_helmet": "Exposed Copper Helmet",
-  "item.erythrium.exposed_copper_chestplate": "Exposed Copper Chestplate",
-  "item.erythrium.exposed_copper_leggings": "Exposed Copper Leggings",
-  "item.erythrium.exposed_copper_boots": "Exposed Copper Boots",
-
-  "item.erythrium.weathered_copper_helmet": "Weathered Copper Helmet",
-  "item.erythrium.weathered_copper_chestplate": "Weathered Copper Chestplate",
-  "item.erythrium.weathered_copper_leggings": "Weathered Copper Leggings",
-  "item.erythrium.weathered_copper_boots": "Weathered Copper Boots",
-
-  "item.erythrium.oxidized_copper_helmet": "Oxidized Copper Helmet",
-  "item.erythrium.oxidized_copper_chestplate": "Oxidized Copper Chestplate",
-  "item.erythrium.oxidized_copper_leggings": "Oxidized Copper Leggings",
-  "item.erythrium.oxidized_copper_boots": "Oxidized Copper Boots",
-
-  "item.erythrium.copper_sword": "Copper Sword",
-  "item.erythrium.copper_pickaxe": "Copper Pickaxe",
-  "item.erythrium.copper_axe": "Copper Axe",
-  "item.erythrium.copper_shovel": "Copper Shovel",
-  "item.erythrium.copper_hoe": "Copper Hoe",
-
-  "item.erythrium.exposed_copper_sword": "Exposed Copper Sword",
-  "item.erythrium.exposed_copper_pickaxe": "Exposed Copper Pickaxe",
-  "item.erythrium.exposed_copper_axe": "Exposed Copper Axe",
-  "item.erythrium.exposed_copper_shovel": "Exposed Copper Shovel",
-  "item.erythrium.exposed_copper_hoe": "Exposed Copper Hoe",
-
-  "item.erythrium.weathered_copper_sword": "Weathered Copper Sword",
-  "item.erythrium.weathered_copper_pickaxe": "Weathered Copper Pickaxe",
-  "item.erythrium.weathered_copper_axe": "Weathered Copper Axe",
-  "item.erythrium.weathered_copper_shovel": "Weathered Copper Shovel",
-  "item.erythrium.weathered_copper_hoe": "Weathered Copper Hoe",
-
-  "item.erythrium.oxidized_copper_sword": "Oxidized Copper Sword",
-  "item.erythrium.oxidized_copper_pickaxe": "Oxidized Copper Pickaxe",
-  "item.erythrium.oxidized_copper_axe": "Oxidized Copper Axe",
-  "item.erythrium.oxidized_copper_shovel": "Oxidized Copper Shovel",
-  "item.erythrium.oxidized_copper_hoe": "Oxidized Copper Hoe",
-
-  "item.erythrium.steel_ingot": "Steel Ingot",
-  "block.erythrium.steel_block": "Block of Steel",
-  "item.erythrium.steel_plate": "Steel Plate",
-  "item.erythrium.steel_sword": "Steel Sword",
-  "item.erythrium.steel_pickaxe": "Steel Pickaxe",
-  "item.erythrium.steel_axe": "Steel Axe",
-  "item.erythrium.steel_shovel": "Steel Shovel",
-  "item.erythrium.steel_hoe": "Steel Hoe",
-
-  "item.erythrium.rose_gold_ingot": "Rose Gold Ingot",
-  "block.erythrium.rose_gold_block": "Block of Rose Gold",
-  "item.erythrium.rose_gold_plate": "Rose Gold Plate",
-  "item.erythrium.rose_gold_sword": "Rose Gold Sword",
-  "item.erythrium.rose_gold_pickaxe": "Rose Gold Pickaxe",
-  "item.erythrium.rose_gold_axe": "Rose Gold Axe",
-  "item.erythrium.rose_gold_shovel": "Rose Gold Shovel",
-  "item.erythrium.rose_gold_hoe": "Rose Gold Hoe",
-
-  "item.erythrium.steel_helmet": "Steel Helmet",
-  "item.erythrium.steel_chestplate": "Steel Chestplate",
-  "item.erythrium.steel_leggings": "Steel Leggings",
-  "item.erythrium.steel_boots": "Steel Boots",
-
-  "item.erythrium.rose_gold_helmet": "Rose Gold Helmet",
-  "item.erythrium.rose_gold_chestplate": "Rose Gold Chestplate",
-  "item.erythrium.rose_gold_leggings": "Rose Gold Leggings",
-  "item.erythrium.rose_gold_boots": "Rose Gold Boots",
-
-  "item.erythrium.obsidian_fragment": "Obsidian Fragment",
-  "item.erythrium.bat_wing": "Bat Wing",
-  "item.erythrium.phantom_eye": "Phantom Eye",
-  "item.erythrium.squid_tentacle": "Squid Tentacle",
-  "item.erythrium.glow_squid_tentacle": "Glow Squid Tentacle",
-  "item.erythrium.cooked_squid_tentacle": "Cooked Squid Tentacle",
-  "item.erythrium.frog_leg": "Frog Leg",
-
-  "item.erythrium.cherries": "Cherries",
-  "item.erythrium.tuna": "Tuna",
-
-  "block.erythrium.scoria": "Scoria",
-  "block.erythrium.gabbro": "Gabbro",
-  "block.erythrium.rhyolite": "Rhyolite",
-
-  "block.erythrium.scoria_stairs": "Scoria Stairs",
-  "block.erythrium.gabbro_stairs": "Gabbro Stairs",
-  "block.erythrium.rhyolite_stairs": "Rhyolite Stairs",
-
-  "block.erythrium.scoria_slab": "Scoria Slab",
-  "block.erythrium.gabbro_slab": "Gabbro Slab",
-  "block.erythrium.rhyolite_slab": "Rhyolite Slab",
-
-  "block.erythrium.scoria_wall": "Scoria Wall",
-  "block.erythrium.gabbro_wall": "Gabbro Wall",
-  "block.erythrium.rhyolite_wall": "Rhyolite Wall",
-
-  "block.erythrium.polished_scoria": "Polished Scoria",
-  "block.erythrium.polished_gabbro": "Polished Gabbro",
-  "block.erythrium.polished_rhyolite": "Polished Rhyolite",
-
-  "block.erythrium.polished_scoria_stairs": "Polished Scoria Stairs",
-  "block.erythrium.polished_gabbro_stairs": "Polished Gabbro Stairs",
-  "block.erythrium.polished_rhyolite_stairs": "Polished Rhyolite Stairs",
-
-  "block.erythrium.polished_scoria_slab": "Polished Scoria Slab",
-  "block.erythrium.polished_gabbro_slab": "Polished Gabbro Slab",
-  "block.erythrium.polished_rhyolite_slab": "Polished Rhyolite Slab",
-
-  "block.erythrium.soul_sandstone": "Soul Sandstone",
-  "block.erythrium.soul_magma_block": "Soul Magma Block",
-  "block.erythrium.glowing_obsidian": "Glowing Obsidian",
-  "block.erythrium.soulbloom_roots": "Soulbloom Roots",
-
-  "item.erythrium.ectoplasm": "Ectoplasm",
-  "item.erythrium.withered_bone": "Whitered Bone",
+  "item.erythrium_upgrade_smithing_template.additions_slot_description": "Add Erythrium Tessera",
 
   "item.erythrium.music_disc_gust": "§bMusic Disc",
   "item.erythrium.music_disc_gust.desc": "MathiMomos - Gust",
@@ -210,6 +47,5 @@
   "item.erythrium.heavy_tomathi_spawn_egg": "Heavy Tomathi Spawn Egg",
   "entity.erythrium.tomathi_big": "Heavy Tomathi",
 
-  "erythrium.erythrium_items_tab": "Erythrium - Items",
-  "erythrium.erythrium_blocks_tab": "Erythrium - Blocks"
+  "erythrium.erythrium_tab": "Erythrium"
 }

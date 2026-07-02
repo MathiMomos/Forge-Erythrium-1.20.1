@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab_top",
-  "textures": {
-    "bottom": "erythrium:block/polished_gabbro",
-    "side": "erythrium:block/polished_gabbro",
-    "top": "erythrium:block/polished_gabbro"
-  }
-}

@@ -2,9 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "###",
-    "#$#",
-    "###"
+    "##",
+    "$$"
   ],
   "key": {
     "#": {
@@ -15,6 +14,7 @@
     }
   },
   "result": {
-    "item": "erythrium:oinkballs"
+    "item": "erythrium:oinkballs",
+    "count": 4
   }
 }
